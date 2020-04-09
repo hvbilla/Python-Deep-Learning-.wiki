@@ -13,7 +13,8 @@ Team Id - 1
 https://github.com/hvbilla/Python-Deep-Learning-/tree/master/project | You tube link
 
 ## Approach: 
-In this project we are differentiating the weed from the crop seedling. For Image processing we have selected the CNN approach. CNN plays vital role in image classification provides decent results. The convolutional neural network (CNN) is a class of deep learning neural networks. CNNs represent a huge breakthrough in image recognition. They’re most commonly used to analyze visual imagery and are frequently working behind the scenes in image classification. CNN is the 
+In this project we are differentiating the weed from the crop seedling. For Image processing we have selected the CNN approach. CNN plays vital role in image classification provides decent results. The convolutional neural network (CNN) is a class of deep learning neural networks. CNNs represent a huge breakthrough in image recognition. They’re most commonly used to analyze visual imagery and are frequently working behind the scenes in image classification. 
+
 **A classic CNN architecture would look something like this:**
 
 **Input ->Convolution ->ReLU ->Convolution ->ReLU ->Pooling ->**
