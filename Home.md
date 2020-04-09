@@ -25,7 +25,7 @@ In this project we are differentiating the weed from the crop seedling.
 The convolutional neural network (CNN) is a class of deep learning neural networks. CNNs represent a huge breakthrough in image recognition. They’re most commonly used to analyze visual imagery and are frequently working behind the scenes in image classification. They can be found at the core of everything from Facebook’s photo tagging to self-driving cars. They’re working hard behind the scenes in everything from healthcare to security.
 Image classification is the process of taking an input (like a picture) and outputting a class (like “cat”) or a probability that the input is a particular class (“there’s a 90% probability that this input is a cat”). You can look at a picture and know that you’re looking at a terrible shot of your own face by convolutional neural network.
 
-## Convolutional Neural Network:
+###Convolutional Neural Network:
 •	starts with an input image
 •	applies many different filters to it to create a feature map
 •	applies a ReLU function to increase non-linearity
@@ -52,26 +52,13 @@ The dataset has about 4750 labeled images (1.73GB) showing plants of 12 differen
 •	Sugar beet
 ![](https://github.com/hvbilla/Python-Deep-Learning-/blob/master/project/Project%20Increment1/Screenshots/Data%20Set%20Description.JPG)
 
+## Dataset Description:
 
+* train.csv - the training set, with plant species organized by folder
+* test.csv - the test set, you need to predict the species of each image
+* sample_submission.csv - a sample submission file in the correct format
 
-
-
-
-
-
-
-
-
-
- 
- 
-
-Dataset Description:
-
-o	train.csv - the training set, with plant species organized by folder
-o	test.csv - the test set, you need to predict the species of each image
-o	sample_submission.csv - a sample submission file in the correct format
-Technical Stack:
+## Technical Stack:
 
 •	Pycharm
 •	Python 3.8
@@ -82,13 +69,13 @@ Technical Stack:
 •	math
 •	pandas
 
+## System Architecture:
 
-System Architecture:
+https://github.com/hvbilla/Python-Deep-Learning-/blob/master/project/Project%20Increment1/Screenshots/Flow.png
 
- 
-Project Implementation:
+# Project Implementation:
 
- Step :1 Data Extraction:
+## Step :1 Data Extraction:
 
 Data extraction is the first step of the project. As part of it, we need to import cv2, glob: which is used to retrieve the files matches with the specified pattern, numpy, matplotlib and pandas.
 
@@ -99,6 +86,7 @@ Similarly, we are assigning all the labels of the images to the trainlabel.
 Cleaning data:
 
 As a part of cleaning the data. We need to separate the subject from background. Since all the photos of our plants in green colour, we are creating a mask to remove the background part of the image.
+
 
 
 
