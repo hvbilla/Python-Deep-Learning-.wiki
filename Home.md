@@ -3,7 +3,7 @@
 ![](https://github.com/hvbilla/Python-Deep-Learning-/blob/master/project/Project%20Increment1/Screenshots/umkc.jpeg)
 
 
-## Increment 1 Project Report
+## Project Report Increment 1
 
 ## Team Members:
 Team Id - 1
@@ -100,6 +100,10 @@ As a part of cleaning the data. We need to separate the subject from background.
 
 
 
+
+
+## Code
+
 ![](https://github.com/hvbilla/Python-Deep-Learning-/blob/master/project/Project%20Increment1/Screenshots/cleaning%201.png)
 
 
@@ -120,7 +124,12 @@ Cleaning the data is done in these five steps:
 
 ### Output:
 
+
 ![](https://github.com/hvbilla/Python-Deep-Learning-/blob/master/project/Project%20Increment1/Screenshots/sample%20output.png)
+
+
+
+
 
 
 
@@ -145,7 +154,13 @@ Cleaning the data is done in these five steps:
 
 
 
+
+
+
 ![](https://github.com/hvbilla/Python-Deep-Learning-/blob/master/project/Project%20Increment1/Screenshots/without%20background.png)
+
+
+
 
 
 
