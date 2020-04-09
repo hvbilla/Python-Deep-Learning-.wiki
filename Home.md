@@ -10,8 +10,7 @@ Team Id - 1
 
 # Plant Seedlings Classification
 ### (Determine the species of a seedling from an image)
-https://github.com/hvbilla/Python-Deep-Learning-/tree/master/project | You tube link
-
+https://github.com/hvbilla/Python-Deep-Learning-/tree/master/project | https://youtu.be/4RYTt2Ms7ho
 ## Approach: 
 In this project we are differentiating the weed from the crop seedling. For Image processing we have selected the CNN approach. CNN plays vital role in image classification provides decent results. The convolutional neural network (CNN) is a class of deep learning neural networks. CNNs represent a huge breakthrough in image recognition. They’re most commonly used to analyze visual imagery and are frequently working behind the scenes in image classification. 
 
@@ -36,18 +35,18 @@ CNN is a feed forward neural network that is generally used for Image recognitio
 ## Data Description:
 
 The dataset has about 4750 labeled images (1.73GB) showing plants of 12 different types. The goal is to classify correctly the species shown on the 794 images (91MB) of the test set. All images are quadratic but vary in size. We are provided with a training set and a test set of images of plant seedlings at various stages of grown. Each image has a filename that is its unique id. The dataset comprises 12 plant species. The goal of the competition is to create a classifier capable of determining a plant's species from a photo. The list of species is as follows:
-•	Black-grass
-•	Charlock
-•	Cleavers
-•	Common Chickweed
-•	Common wheat
-•	Fat Hen
-•	Loose Silky-bent
-•	Maize
-•	Scentless Mayweed
-•	Shepherds Purse
-•	Small-flowered Cranesbill
-•	Sugar beet
+* Black-grass
+* Charlock
+* Cleavers
+* Common Chickweed
+* Common wheat
+* Fat Hen
+* Loose Silky-bent
+* Maize
+* Scentless Mayweed
+* Shepherds Purse
+* Small-flowered Cranesbill
+* Sugar beet
 ![](https://github.com/hvbilla/Python-Deep-Learning-/blob/master/project/Project%20Increment1/Screenshots/Data%20Set%20Description.JPG)
 
 ## Dataset Description:
@@ -95,7 +94,13 @@ As a part of cleaning the data. We need to separate the subject from background.
 ### Output:
 ![](https://github.com/hvbilla/Python-Deep-Learning-/blob/master/project/Project%20Increment1/Screenshots/cleaning%20step1.png)
 
-Cleaning the data is taken in six steps. Blurring the input image. In the step 2, RGB image is converted into HSV (hue, saturation and value). Since it is easier to represent a color range than in RGB color space. A mask is created with the range of green. A Boolean mask is created.
+Cleaning the data is done in these five steps:
+* Blurring the input image. 
+* Converting the RGB image into HSV (hue, saturation and value). Since it is easier to represent a color range than in RGB 
+* color space. 
+* Creating a mask with the green range. 
+* Creating a Boolean mask
+
 
 
 
@@ -108,6 +113,8 @@ Cleaning the data is taken in six steps. Blurring the input image. In the step 2
 * Sai Srinivas Vidiyala		: 25%
 
 ## Conclusion:
+This phase of the project helped us create a basic idea on how to read and clean the data, how to do image classification, approaches and techniques that help us in gaining better results for our outputs.
+
 
 
 
