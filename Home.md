@@ -101,6 +101,11 @@ Cleaning the data is done in these five steps:
 * Creating a mask with the green range. 
 * Creating a Boolean mask
 
+### Output:
+![](https://github.com/hvbilla/Python-Deep-Learning-/blob/master/project/Project%20Increment1/Screenshots/sample%20output.png)
+![](https://github.com/hvbilla/Python-Deep-Learning-/blob/master/project/Project%20Increment1/Screenshots/six%20steps.png)
+
+
 
 
 
