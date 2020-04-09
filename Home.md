@@ -1,4 +1,4 @@
-
+![](https://github.com/hvbilla/Python-Deep-Learning-/blob/master/project/Project%20Increment1/Screenshots/umkc.jpeg)
 
 # Python and Deep Learning Programming -CSEE 5590 0001 Spring 2020-Increment 1 Project Report
 
@@ -94,9 +94,19 @@ As a part of cleaning the data. We need to separate the subject from background.
 
 ![](https://github.com/hvbilla/Python-Deep-Learning-/blob/master/project/Project%20Increment1/Screenshots/HSV.png)
 
+
+
+
 ![](https://github.com/hvbilla/Python-Deep-Learning-/blob/master/project/Project%20Increment1/Screenshots/cleaning%201.png)
+
+
+
+
 ### Output:
+
 ![](https://github.com/hvbilla/Python-Deep-Learning-/blob/master/project/Project%20Increment1/Screenshots/cleaning%20step1.png)
+
+
 
 Cleaning the data is done in these five steps:
 * Blurring the input image. 
@@ -106,7 +116,11 @@ Cleaning the data is done in these five steps:
 * Creating a Boolean mask
 
 ### Output:
+
 ![](https://github.com/hvbilla/Python-Deep-Learning-/blob/master/project/Project%20Increment1/Screenshots/sample%20output.png)
+
+
+
 
 
 
@@ -116,7 +130,14 @@ Cleaning the data is done in these five steps:
 
 
 
+
+
+
+
 ![](https://github.com/hvbilla/Python-Deep-Learning-/blob/master/project/Project%20Increment1/Screenshots/without%20background.png)
+
+
+
 
 
 
