@@ -1,6 +1,4 @@
-* ````![](https://github.com/hvbilla/Python-Deep-Learning-/blob/master/project/Project%20Increment1/Screenshots/Umkc.png)
-
-
+![](https://github.com/hvbilla/Python-Deep-Learning-/blob/master/project/Project%20Increment1/Screenshots/Umkc.png)
 
  
 
