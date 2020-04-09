@@ -5,43 +5,27 @@
 
 ***
 
-                                          #Python and Deep Learning Programming 
-CSEE 5590 0001
-                                                            Spring 2020
-Increment Project Report
-Team Id - 1
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Team Members:
+# Python and Deep Learning Programming -CSEE 5590 0001 Spring 2020
+                                                          
+# Increment Project Report
+# Team Id - 1
+## Team Members:
 Sai Harshavardhan Maddula(class Id: 15 )
 Venkata Sri Rohita Goparaju(class Id: 27)
 Divya Reddy Bandari(class Id: 7)
 Sai Srinivas Vidiyala(class Id: 17)
 
 
-Plant Seedlings Classification
-(Determine the species of a seedling from an image)
+# Plant Seedlings Classification
+### (Determine the species of a seedling from an image)
 https://github.com/hvbilla/Python-Deep-Learning-/tree/master/project | You tube link
 
-Approach: 
+## Approach: 
 In this project we are differentiating the weed from the crop seedling. 
 The convolutional neural network (CNN) is a class of deep learning neural networks. CNNs represent a huge breakthrough in image recognition. They’re most commonly used to analyze visual imagery and are frequently working behind the scenes in image classification. They can be found at the core of everything from Facebook’s photo tagging to self-driving cars. They’re working hard behind the scenes in everything from healthcare to security.
 Image classification is the process of taking an input (like a picture) and outputting a class (like “cat”) or a probability that the input is a particular class (“there’s a 90% probability that this input is a cat”). You can look at a picture and know that you’re looking at a terrible shot of your own face by convolutional neural network.
 
-Convolutional Neural Network:
+## Convolutional Neural Network:
 •	starts with an input image
 •	applies many different filters to it to create a feature map
 •	applies a ReLU function to increase non-linearity
@@ -51,12 +35,7 @@ Convolutional Neural Network:
 •	processes the features through the network. The final fully connected layer provides the “voting” of the classes that we’re after.
 •	trains through forward propagation and backpropagation for many, many epochs. This repeats until we have a well-defined neural network with trained weights and feature detectors.
 
-
-
-
-
-
-Data Description:
+## Data Description:
 
 The dataset has about 4750 labeled images (1.73GB) showing plants of 12 different types. The goal is to classify correctly the species shown on the 794 images (91MB) of the test set. All images are quadratic but vary in size. We are provided with a training set and a test set of images of plant seedlings at various stages of grown. Each image has a filename that is its unique id. The dataset comprises 12 plant species. The goal of the competition is to create a classifier capable of determining a plant's species from a photo. The list of species is as follows:
 •	Black-grass
@@ -71,6 +50,7 @@ The dataset has about 4750 labeled images (1.73GB) showing plants of 12 differen
 •	Shepherds Purse
 •	Small-flowered Cranesbill
 •	Sugar beet
+![](https://github.com/hvbilla/Python-Deep-Learning-/blob/master/project/Project%20Increment1/Screenshots/Data%20Set%20Description.JPG)
 
 
 
