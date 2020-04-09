@@ -1,8 +1,7 @@
-# Python and Deep Learning Programming -CSEE 5590 0001 Spring 2020
-                                                          
-# Increment Project Report
-# Team Id - 1
+# Python and Deep Learning Programming -CSEE 5590 0001 Spring 2020-Increment 1 Project Report
+
 ## Team Members:
+Team Id - 1
 * Sai Harshavardhan Maddula(class Id: 15 )                                                                             
 * Venkata Sri Rohita Goparaju(class Id: 27)
 * Divya Reddy Bandari(class Id: 7)
