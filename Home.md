@@ -115,7 +115,7 @@ As a part of cleaning the data. We need to separate the subject from background.
 
 
 
-Cleaning the data is done in these five steps:
+**Cleaning the data is done in these five steps:**
 * Blurring the input image. 
 * Converting the RGB image into HSV (hue, saturation and value). Since it is easier to represent a color range than in RGB 
 * color space. 
@@ -183,6 +183,9 @@ Cleaning the data is done in these five steps:
 * Venkata Sri Rohita Goparaju	: 25%
 * Divya Reddy Bandari		: 25%
 * Sai Srinivas Vidiyala		: 25%
+
+**Github link:** https://github.com/hvbilla/Python-Deep-Learning-/wiki
+**You Tube link :**https://youtu.be/4RYTt2Ms7ho
 
 ## Conclusion:
 This phase of the project helped us create a basic idea on how to read and clean the data, how to do image classification, approaches and techniques that help us in gaining better results for our outputs.
