@@ -71,7 +71,7 @@ The dataset has about 4750 labeled images (1.73GB) showing plants of 12 differen
 
 ## System Architecture:
 
-                   ![](https://github.com/hvbilla/Python-Deep-Learning-/blob/master/project/Project%20Increment1/Screenshots/Flow.png)
+![](https://github.com/hvbilla/Python-Deep-Learning-/blob/master/project/Project%20Increment1/Screenshots/Flow.png)
 
 # Project Implementation:
 
