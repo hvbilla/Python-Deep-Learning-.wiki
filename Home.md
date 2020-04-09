@@ -83,12 +83,8 @@ Similarly, we are assigning all the labels of the images to the trainlabel.
 
 ## Step :2 Cleaning Data:
 
-As a part of cleaning the data. We need to separate the subject from background. Since all the photos of our plants in green colour, we are creating a mask to remove the background part of the image.
-
-
-
-
-
+As a part of cleaning the data. We need to separate the subject from background. Since all the photos of our plants in green color, we are creating a mask to remove the background part of the image.
+Cleaning the data is taken in six steps. Blurring the input image. In the step 2, RGB image is converted into HSV (hue, saturation and value). Since it is easier to represent a color range than in RGB color space. A mask is created with the range of green. A Boolean mask is created.
 
 ## Team Contribution:
 Sai Harshavardhan Maddula	: 25%
