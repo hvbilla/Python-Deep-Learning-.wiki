@@ -90,6 +90,8 @@ Similarly, we are assigning all the labels of the images to the trainlabel.
 
 As a part of cleaning the data. We need to separate the subject from background. Since all the photos of our plants in green color, we are creating a mask to remove the background part of the image.
 
+![](https://github.com/hvbilla/Python-Deep-Learning-/blob/master/project/Project%20Increment1/Screenshots/HSV.png)
+
 ![](https://github.com/hvbilla/Python-Deep-Learning-/blob/master/project/Project%20Increment1/Screenshots/cleaning%201.png)
 ### Output:
 ![](https://github.com/hvbilla/Python-Deep-Learning-/blob/master/project/Project%20Increment1/Screenshots/cleaning%20step1.png)
