@@ -65,14 +65,14 @@ The dataset has about 4750 labeled images (1.73GB) showing plants of 12 differen
 
 ## Technical Stack:
 
-•	Pycharm
-•	Python 3.8
-•	cv2
-•	glob
-•	numpy
-•	matplotlib
-•	math
-•	pandas
+* Pycharm
+* Python 3.8
+* cv2
+* glob
+* numpy
+* matplotlib
+* math
+* pandas
 
 ## System Architecture:
 
@@ -97,13 +97,13 @@ As a part of cleaning the data. We need to separate the subject from background.
 
 
 
-Team Contribution:
+## Team Contribution:
 Sai Harshavardhan Maddula	: 25%
 Venkata Sri Rohita Goparaju	: 25%
 Divya Reddy Bandari		: 25%
 Sai Srinivas Vidiyala		: 25%
 
-Conclusion:
+## Conclusion:
 
 
 
