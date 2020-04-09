@@ -194,7 +194,7 @@ As a part of cleaning the data. We need to separate the subject from background.
 
 **Github link:** https://github.com/hvbilla/Python-Deep-Learning-/wiki
 
-**You Tube link :**https://youtu.be/4RYTt2Ms7ho
+**You Tube link** :https://youtu.be/4RYTt2Ms7ho
 
 ## Conclusion:
 This phase of the project helped us create a basic idea on how to read and clean the data, how to do image classification, approaches and techniques that help us in gaining better results for our outputs.
