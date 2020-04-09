@@ -1,6 +1,9 @@
+# Python and Deep Learning Programming -CSEE 5590 0001 Spring 2020
+
 ![](https://github.com/hvbilla/Python-Deep-Learning-/blob/master/project/Project%20Increment1/Screenshots/umkc.jpeg)
 
-# Python and Deep Learning Programming -CSEE 5590 0001 Spring 2020-Increment 1 Project Report
+
+## Increment 1 Project Report
 
 ## Team Members:
 Team Id - 1
@@ -125,6 +128,10 @@ Cleaning the data is done in these five steps:
 
 
 
+
+
+
+
 ![](https://github.com/hvbilla/Python-Deep-Learning-/blob/master/project/Project%20Increment1/Screenshots/six%20steps.png)
 
 
@@ -134,7 +141,16 @@ Cleaning the data is done in these five steps:
 
 
 
+
+
+
+
 ![](https://github.com/hvbilla/Python-Deep-Learning-/blob/master/project/Project%20Increment1/Screenshots/without%20background.png)
+
+
+
+
+
 
 
 
