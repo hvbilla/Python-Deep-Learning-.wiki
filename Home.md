@@ -77,11 +77,12 @@ The dataset has about 4750 labeled images (1.73GB) showing plants of 12 differen
 
 Data extraction is the first step of the project. As part of it, we need to import cv2, glob: which is used to retrieve the files matches with the specified pattern, numpy, matplotlib and pandas.
 
+![](https://github.com/hvbilla/Python-Deep-Learning-/blob/master/project/Project%20Increment1/Screenshots/images%20import%20.png)
+
 We are assigning 70 to scale variable and this variable is used to call all the pictures in our library to 70 pixels. All the images which end with .png extension are accredit to the path variable. We are retrieving all the images in the specified pattern in using glob function. Total count of the files will be assigned to the num. 
 All the images are resized using the loop function and assigned to the train dictionary. 
 Similarly, we are assigning all the labels of the images to the trainlabel.
 
-![](https://github.com/hvbilla/Python-Deep-Learning-/blob/master/project/Project%20Increment1/Screenshots/images%20import%20.png)
 
 
 ## Step :2 Cleaning Data:
