@@ -1,19 +1,12 @@
-![](https://github.com/hvbilla/Python-Deep-Learning-/blob/master/project/Project%20Increment1/Screenshots/Umkc.png)
-
- 
-
-
-***
-
 # Python and Deep Learning Programming -CSEE 5590 0001 Spring 2020
                                                           
 # Increment Project Report
 # Team Id - 1
 ## Team Members:
-Sai Harshavardhan Maddula(class Id: 15 )
-Venkata Sri Rohita Goparaju(class Id: 27)
-Divya Reddy Bandari(class Id: 7)
-Sai Srinivas Vidiyala(class Id: 17)
+* Sai Harshavardhan Maddula(class Id: 15 )                                                                             
+* Venkata Sri Rohita Goparaju(class Id: 27)
+* Divya Reddy Bandari(class Id: 7)
+* Sai Srinivas Vidiyala(class Id: 17)
 
 
 # Plant Seedlings Classification
@@ -22,10 +15,10 @@ https://github.com/hvbilla/Python-Deep-Learning-/tree/master/project | You tube 
 
 ## Approach: 
 In this project we are differentiating the weed from the crop seedling. For Image processing we have selected the CNN approach. CNN plays vital role in image classification provides decent results. The convolutional neural network (CNN) is a class of deep learning neural networks. CNNs represent a huge breakthrough in image recognition. They’re most commonly used to analyze visual imagery and are frequently working behind the scenes in image classification. CNN is the 
-## A classic CNN architecture would look something like this:
+**A classic CNN architecture would look something like this:**
 
-## Input ->Convolution ->ReLU ->Convolution ->ReLU ->Pooling ->
-ReLU ->Convolution ->ReLU ->Pooling ->Fully Connected
+**Input ->Convolution ->ReLU ->Convolution ->ReLU ->Pooling ->**
+**ReLU ->Convolution ->ReLU ->Pooling ->Fully Connected**
 
 CNN is a feed forward neural network that is generally used for Image recognition and object classification. Image classification is the process of taking an input (like a picture) and outputting a class (like “cat”) or a probability that the input is a particular class (“there’s a 90% probability that this input is a cat”). You can look at a picture and know that you’re looking at a terrible shot of your own face by convolutional neural network.
 
