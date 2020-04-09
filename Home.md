@@ -22,7 +22,7 @@ In this project we are differentiating the weed from the crop seedling. For Imag
 
 CNN is a feed forward neural network that is generally used for Image recognition and object classification. Image classification is the process of taking an input (like a picture) and outputting a class (like “cat”) or a probability that the input is a particular class (“there’s a 90% probability that this input is a cat”). You can look at a picture and know that you’re looking at a terrible shot of your own face by convolutional neural network.
 
-###Convolutional Neural Network:
+### Convolutional Neural Network:
 
 •	starts with an input image
 •	applies many different filters to it to create a feature map
