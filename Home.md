@@ -83,6 +83,8 @@ We are assigning 70 to scale variable and this variable is used to call all the 
 All the images are resized using the loop function and assigned to the train dictionary. 
 Similarly, we are assigning all the labels of the images to the trainlabel.
 
+![](https://github.com/hvbilla/Python-Deep-Learning-/blob/master/project/Project%20Increment1/Screenshots/sample%20output1.png)
+
 
 
 ## Step :2 Cleaning Data:
