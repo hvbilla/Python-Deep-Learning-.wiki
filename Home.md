@@ -40,6 +40,7 @@ CNN is a feed forward neural network that is generally used for Image recognitio
 ## Data Description:
 
 The dataset has about 4750 labeled images (1.73GB) showing plants of 12 different types. The goal is to classify correctly the species shown on the 794 images (91MB) of the test set. All images are quadratic but vary in size. We are provided with a training set and a test set of images of plant seedlings at various stages of grown. Each image has a filename that is its unique id. The dataset comprises 12 plant species. The goal of the competition is to create a classifier capable of determining a plant's species from a photo. The list of species is as follows:
+
 * Black-grass
 * Charlock
 * Cleavers
@@ -52,6 +53,7 @@ The dataset has about 4750 labeled images (1.73GB) showing plants of 12 differen
 * Shepherds Purse
 * Small-flowered Cranesbill
 * Sugar beet
+
 ![](https://github.com/hvbilla/Python-Deep-Learning-/blob/master/project/Project%20Increment1/Screenshots/Data%20Set%20Description.JPG)
 
 ## Dataset Description:
@@ -81,11 +83,17 @@ The dataset has about 4750 labeled images (1.73GB) showing plants of 12 differen
 
 Data extraction is the first step of the project. As part of it, we need to import cv2, glob: which is used to retrieve the files matches with the specified pattern, numpy, matplotlib and pandas.
 
+
+
 ![](https://github.com/hvbilla/Python-Deep-Learning-/blob/master/project/Project%20Increment1/Screenshots/images%20import%20.png)
+
+
 
 We are assigning 70 to scale variable and this variable is used to call all the pictures in our library to 70 pixels. All the images which end with .png extension are accredit to the path variable. We are retrieving all the images in the specified pattern in using glob function. Total count of the files will be assigned to the num. 
 All the images are resized using the loop function and assigned to the train dictionary. 
-Similarly, we are assigning all the labels of the images to the trainlabel.
+Similarly, we are assigning all the labels of the images to the train label.
+
+
 
 ![](https://github.com/hvbilla/Python-Deep-Learning-/blob/master/project/Project%20Increment1/Screenshots/sample%20output1.png)
 
@@ -185,6 +193,7 @@ As a part of cleaning the data. We need to separate the subject from background.
 * Sai Srinivas Vidiyala		: 25%
 
 **Github link:** https://github.com/hvbilla/Python-Deep-Learning-/wiki
+
 **You Tube link :**https://youtu.be/4RYTt2Ms7ho
 
 ## Conclusion:
