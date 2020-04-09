@@ -24,14 +24,14 @@ CNN is a feed forward neural network that is generally used for Image recognitio
 
 ### Convolutional Neural Network:
 
-•	starts with an input image
-•	applies many different filters to it to create a feature map
-•	applies a ReLU function to increase non-linearity
-•	applies a pooling layer to each feature map
-•	flattens the pooled images into one long vector.
-•	inputs the vector into a fully connected artificial neural network.
-•	processes the features through the network. The final fully connected layer provides the “voting” of the classes that we’re after.
-•	trains through forward propagation and backpropagation for many, many epochs. This repeats until we have a well-defined neural network with trained weights and feature detectors.
+* starts with an input image
+* applies many different filters to it to create a feature map
+* applies a ReLU function to increase non-linearity
+* applies a pooling layer to each feature map
+* flattens the pooled images into one long vector.
+* inputs the vector into a fully connected artificial neural network.
+* processes the features through the network. The final fully connected layer provides the “voting” of the classes that we’re after.
+* trains through forward propagation and backpropagation for many, many epochs. This repeats until we have a well-defined neural network with trained weights and feature detectors.
 
 ## Data Description:
 
