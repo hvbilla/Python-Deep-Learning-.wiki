@@ -21,11 +21,16 @@ Sai Srinivas Vidiyala(class Id: 17)
 https://github.com/hvbilla/Python-Deep-Learning-/tree/master/project | You tube link
 
 ## Approach: 
-In this project we are differentiating the weed from the crop seedling. 
-The convolutional neural network (CNN) is a class of deep learning neural networks. CNNs represent a huge breakthrough in image recognition. They’re most commonly used to analyze visual imagery and are frequently working behind the scenes in image classification. They can be found at the core of everything from Facebook’s photo tagging to self-driving cars. They’re working hard behind the scenes in everything from healthcare to security.
-Image classification is the process of taking an input (like a picture) and outputting a class (like “cat”) or a probability that the input is a particular class (“there’s a 90% probability that this input is a cat”). You can look at a picture and know that you’re looking at a terrible shot of your own face by convolutional neural network.
+In this project we are differentiating the weed from the crop seedling. For Image processing we have selected the CNN approach. CNN plays vital role in image classification provides decent results. The convolutional neural network (CNN) is a class of deep learning neural networks. CNNs represent a huge breakthrough in image recognition. They’re most commonly used to analyze visual imagery and are frequently working behind the scenes in image classification. CNN is the 
+## A classic CNN architecture would look something like this:
+
+## Input ->Convolution ->ReLU ->Convolution ->ReLU ->Pooling ->
+ReLU ->Convolution ->ReLU ->Pooling ->Fully Connected
+
+CNN is a feed forward neural network that is generally used for Image recognition and object classification. Image classification is the process of taking an input (like a picture) and outputting a class (like “cat”) or a probability that the input is a particular class (“there’s a 90% probability that this input is a cat”). You can look at a picture and know that you’re looking at a terrible shot of your own face by convolutional neural network.
 
 ###Convolutional Neural Network:
+
 •	starts with an input image
 •	applies many different filters to it to create a feature map
 •	applies a ReLU function to increase non-linearity
@@ -83,7 +88,7 @@ We are assigning 70 to scale variable and this variable is used to call all the 
 All the images are resized using the loop function and assigned to the train dictionary. 
 Similarly, we are assigning all the labels of the images to the trainlabel.
 
-Cleaning data:
+## Step :2 Cleaning Data:
 
 As a part of cleaning the data. We need to separate the subject from background. Since all the photos of our plants in green colour, we are creating a mask to remove the background part of the image.
 
