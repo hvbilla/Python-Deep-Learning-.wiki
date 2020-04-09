@@ -81,6 +81,9 @@ We are assigning 70 to scale variable and this variable is used to call all the 
 All the images are resized using the loop function and assigned to the train dictionary. 
 Similarly, we are assigning all the labels of the images to the trainlabel.
 
+![](https://github.com/hvbilla/Python-Deep-Learning-/blob/master/project/Project%20Increment1/Screenshots/images%20import%20.png)
+
+
 ## Step :2 Cleaning Data:
 
 As a part of cleaning the data. We need to separate the subject from background. Since all the photos of our plants in green color, we are creating a mask to remove the background part of the image.
