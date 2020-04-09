@@ -87,10 +87,10 @@ As a part of cleaning the data. We need to separate the subject from background.
 Cleaning the data is taken in six steps. Blurring the input image. In the step 2, RGB image is converted into HSV (hue, saturation and value). Since it is easier to represent a color range than in RGB color space. A mask is created with the range of green. A Boolean mask is created.
 
 ## Team Contribution:
-Sai Harshavardhan Maddula	: 25%
-Venkata Sri Rohita Goparaju	: 25%
-Divya Reddy Bandari		: 25%
-Sai Srinivas Vidiyala		: 25%
+* Sai Harshavardhan Maddula	: 25%
+* Venkata Sri Rohita Goparaju	: 25%
+* Divya Reddy Bandari		: 25%
+* Sai Srinivas Vidiyala		: 25%
 
 ## Conclusion:
 
