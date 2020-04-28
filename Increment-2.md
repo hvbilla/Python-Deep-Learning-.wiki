@@ -179,7 +179,6 @@ As a part of cleaning the data. We need to separate the subject from background.
 
 
 
-![image1](project/Project increment2/Screenshots/Screen Shot 2020-04-27 at 5.58.26 PM.png)
 
 
 
