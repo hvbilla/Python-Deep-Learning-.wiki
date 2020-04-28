@@ -197,11 +197,36 @@ We need to encode all labels in this way.
 
 ### Output
 ![Screen Shot 2020-04-27 at 5 58 26 PM](https://user-images.githubusercontent.com/22722926/80444581-a4a75f80-88d7-11ea-8bac-e9241933b011.png)
+As we can see, we have different counts of images of different species. So, data is unbalanced
 
+### Step 4: Model
+**Split Dataset: ** Split data on training and validation set. 10% of data became the validation set
+
+Our data is unbalanced, so for avoid inaccurate evaluation of model set stratify=clearTrainLabel
 
 ![Screen Shot 2020-04-27 at 5 58 43 PM](https://user-images.githubusercontent.com/22722926/80444582-a53ff600-88d7-11ea-9c6f-e851aaf56e68.png)
+
+**Data generator: **
+To avoid overfitting we need to create image generator which will randomly rotate, zoom, shift and flip image during the fitting of the model.
+
+* Set random rotation from 0 to 180 degrees
+* Set random zoom at 0.1
+* Set random shifting at 0.1
+* Set horisontal and vertical flips
+
 ![Screen Shot 2020-04-27 at 5 58 56 PM](https://user-images.githubusercontent.com/22722926/80444585-a5d88c80-88d7-11ea-9325-957f96c329ca.png)
+
+**Create model**
+For creation model we used _Keras_ Sequential.
+
+We have created model with six convolutional layers and three fully-connected layers in the end. First two convolutional layers have 64 filters, next 128 filters and the last two layers have 256 filters. After each pair of convolution layers model have max pooling layer. Also, to reduce overfitting after each pair of convolution layers we use dropout layer (10% between convolutional layers and 50% between fully connect layers) and between each layer we use batch normalization layer.
+
+In the end we used three fully-connected layers for classifying. In the last layer the neural net outputs distribution of probability for each of 12 classes.
+
+### Code
 ![Screen Shot 2020-04-27 at 6 00 18 PM](https://user-images.githubusercontent.com/22722926/80444586-a5d88c80-88d7-11ea-83c0-a890b4c274e3.png)
+
+### Output
 ![Screen Shot 2020-04-27 at 6 00 34 PM](https://user-images.githubusercontent.com/22722926/80444587-a6712300-88d7-11ea-9ddf-e4ccdd1a8e3d.png)
 ![Screen Shot 2020-04-27 at 6 01 22 PM](https://user-images.githubusercontent.com/22722926/80444588-a6712300-88d7-11ea-801e-91b1f49ba066.png)
 ![Screen Shot 2020-04-27 at 6 01 37 PM](https://user-images.githubusercontent.com/22722926/80444589-a6712300-88d7-11ea-97f4-7f0da629030e.png)
