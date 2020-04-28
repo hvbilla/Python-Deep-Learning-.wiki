@@ -184,35 +184,36 @@ As a part of cleaning the data. We need to separate the subject from background.
 Now, we are setting the values of input from [0...255] to [0...1] (RGB color-space encode colors with numbers [0...255]). 
 Convolution Neural Networks will train faster if we use [0...1] input
 
-### Code 
+### Code: 
 ![Screen Shot 2020-04-27 at 6 03 21 PM](https://user-images.githubusercontent.com/22722926/80444596-a7a25000-88d7-11ea-9f11-826369cf3a16.png)
 
 ### Categorizing labels:
-Now we encode image labels. Labels are 12 string names, so we could create classes array with this names, for example ['Black-grass' 'Charlock' 'Cleavers' 'Common Chickweed' 'Common wheat' 'Fat Hen' 'Loose Silky-bent' 'Maize' 'Scentless Mayweed' 'Shepherds Purse' 'Small-flowered Cranesbill' 'Sugar beet'] and encode every label by position in this array. For example 'Charlock' -> [0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0].
+Now we have encoded image labels. 
+Labels are 12 string names, so we could create classes array with this names, for example ['Black-grass' 'Charlock' 'Cleavers' 'Common Chickweed' 'Common wheat' 'Fat Hen' 'Loose Silky-bent' 'Maize' 'Scentless Mayweed' 'Shepherds Purse' 'Small-flowered Cranesbill' 'Sugar beet'] and encode every label by position in this array. For example 'Charlock' -> [0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0].
 
 We need to encode all labels in this way.
 
-### Code
+### Code:
 ![Screen Shot 2020-04-27 at 5 58 17 PM](https://user-images.githubusercontent.com/22722926/80444576-a40ec900-88d7-11ea-8f85-292179a50de1.png)
 
-### Output
+### Output:
 ![Screen Shot 2020-04-27 at 5 58 26 PM](https://user-images.githubusercontent.com/22722926/80444581-a4a75f80-88d7-11ea-8bac-e9241933b011.png)
 As we can see, we have different counts of images of different species. So, data is unbalanced
 
 ### Step 4: Model
-**Split Dataset: ** Split data on training and validation set. 10% of data became the validation set
+**Split Dataset:** Split data on training and validation set. 10% of data became the validation set
 
 Our data is unbalanced, so for avoid inaccurate evaluation of model set stratify=clearTrainLabel
 
 ![Screen Shot 2020-04-27 at 5 58 43 PM](https://user-images.githubusercontent.com/22722926/80444582-a53ff600-88d7-11ea-9c6f-e851aaf56e68.png)
 
 **Data generator:**
-To avoid overfitting we need to create image generator which will randomly rotate, zoom, shift and flip image during the fitting of the model.
+To avoid overfitting we have created image generator which will randomly rotate, zoom, shift and flip image during the fitting of the model.
 
 * Set random rotation from 0 to 180 degrees
 * Set random zoom at 0.1
 * Set random shifting at 0.1
-* Set horisontal and vertical flips
+* Set horizontal and vertical flips
 
 ![Screen Shot 2020-04-27 at 5 58 56 PM](https://user-images.githubusercontent.com/22722926/80444585-a5d88c80-88d7-11ea-9325-957f96c329ca.png)
 
@@ -223,31 +224,60 @@ We have created model with six convolutional layers and three fully-connected la
 
 In the end we used three fully-connected layers for classifying. In the last layer the neural net outputs distribution of probability for each of 12 classes.
 
-### Code
+### Code:
 ![Screen Shot 2020-04-27 at 10 58 23 PM](https://user-images.githubusercontent.com/22722926/80445845-dc63d680-88da-11ea-86db-ca541f5a88d1.png)
 
 
-### Output
+### Output:
 ![Screen Shot 2020-04-27 at 10 58 42 PM](https://user-images.githubusercontent.com/22722926/80445853-e08ff400-88da-11ea-95a6-2d88ca1fc721.png)
 
-### Fit model
+### Fit model:
 Here we'll train our model. Firstly, we set several callbacks. 
-First callback reduce model learning rate. With high learning rate model quicker is the convergence, however with high learning rate the model could fall into a local minimum. So, we will decrease the learning rate at the process of fitting. We will reduce learning rate if the accuracy is not improved after for three epoch. Other two callbacks save best and last weights of model.
+Callback reduce model learning rate. With high learning rate model quicker is the convergence, however with high learning rate the model could fall into a local minimum. So, we will decrease the learning rate at the process of fitting. We will reduce learning rate if the accuracy is not improved after for three epoch. Other two callbacks save best and last weights of model.
 
 We won't train model on kaggle kernel, because it is too long process, so i comment the lines of code with fitting.
 
 ### Code:
 ![Screen Shot 2020-04-27 at 6 00 18 PM](https://user-images.githubusercontent.com/22722926/80444586-a5d88c80-88d7-11ea-83c0-a890b4c274e3.png)
 
+### Evaluate model
+Load model from file
+Here we load the weights of best-fitting model from file (we used dataset with weights of model, which we trained earlier). Also we loaded data from Data.npz training and validation data sets, on which model was fitting for evaluating the model accuracy.
 
+### Code:
 ![Screen Shot 2020-04-27 at 6 00 34 PM](https://user-images.githubusercontent.com/22722926/80444587-a6712300-88d7-11ea-9ddf-e4ccdd1a8e3d.png)
+
+### Output:
 ![Screen Shot 2020-04-27 at 6 01 22 PM](https://user-images.githubusercontent.com/22722926/80444588-a6712300-88d7-11ea-801e-91b1f49ba066.png)
+
+### Confusion matrix: 
+We have made the confusion matrix in order to see whether the predicted results and the actual results are same or not. The rows have the actual values and the columns are where we have the predicted results
+
+### Code:
 ![Screen Shot 2020-04-27 at 6 01 37 PM](https://user-images.githubusercontent.com/22722926/80444589-a6712300-88d7-11ea-97f4-7f0da629030e.png)
+
+### Output:
 ![Screen Shot 2020-04-27 at 6 01 46 PM](https://user-images.githubusercontent.com/22722926/80444590-a709b980-88d7-11ea-9437-289a0a2b8f2a.png)
+
+### Get results:
+And finally we get the result of prediction on test data.
+
+### Code:
 ![Screen Shot 2020-04-27 at 6 02 00 PM](https://user-images.githubusercontent.com/22722926/80444591-a709b980-88d7-11ea-9991-017c7cccfc14.png)
+
+### Output:
 ![Screen Shot 2020-04-27 at 6 02 10 PM](https://user-images.githubusercontent.com/22722926/80444592-a709b980-88d7-11ea-84e7-7bcba328b97f.png)
+
+
 ![Screen Shot 2020-04-27 at 6 02 17 PM](https://user-images.githubusercontent.com/22722926/80444593-a7a25000-88d7-11ea-936d-3ad35850be6f.png)
+
+### Sample output:
+The results of some samples are printed out
+
+### Code:
 ![Screen Shot 2020-04-27 at 6 02 25 PM](https://user-images.githubusercontent.com/22722926/80444594-a7a25000-88d7-11ea-874b-b74171cb8ba0.png)
+
+### Output:
 ![Screen Shot 2020-04-27 at 6 02 30 PM](https://user-images.githubusercontent.com/22722926/80444595-a7a25000-88d7-11ea-93d4-faeec61405dd.png)
 
 
