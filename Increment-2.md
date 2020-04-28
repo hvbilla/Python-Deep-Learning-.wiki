@@ -206,7 +206,7 @@ Our data is unbalanced, so for avoid inaccurate evaluation of model set stratify
 
 ![Screen Shot 2020-04-27 at 5 58 43 PM](https://user-images.githubusercontent.com/22722926/80444582-a53ff600-88d7-11ea-9c6f-e851aaf56e68.png)
 
-**Data generator: **
+**Data generator:**
 To avoid overfitting we need to create image generator which will randomly rotate, zoom, shift and flip image during the fitting of the model.
 
 * Set random rotation from 0 to 180 degrees
@@ -224,9 +224,22 @@ We have created model with six convolutional layers and three fully-connected la
 In the end we used three fully-connected layers for classifying. In the last layer the neural net outputs distribution of probability for each of 12 classes.
 
 ### Code
-![Screen Shot 2020-04-27 at 6 00 18 PM](https://user-images.githubusercontent.com/22722926/80444586-a5d88c80-88d7-11ea-83c0-a890b4c274e3.png)
+![Screen Shot 2020-04-27 at 10 58 23 PM](https://user-images.githubusercontent.com/22722926/80445845-dc63d680-88da-11ea-86db-ca541f5a88d1.png)
+
 
 ### Output
+![Screen Shot 2020-04-27 at 10 58 42 PM](https://user-images.githubusercontent.com/22722926/80445853-e08ff400-88da-11ea-95a6-2d88ca1fc721.png)
+
+### Fit model
+Here we'll train our model. Firstly, we set several callbacks. 
+First callback reduce model learning rate. With high learning rate model quicker is the convergence, however with high learning rate the model could fall into a local minimum. So, we will decrease the learning rate at the process of fitting. We will reduce learning rate if the accuracy is not improved after for three epoch. Other two callbacks save best and last weights of model.
+
+We won't train model on kaggle kernel, because it is too long process, so i comment the lines of code with fitting.
+
+### Code:
+![Screen Shot 2020-04-27 at 6 00 18 PM](https://user-images.githubusercontent.com/22722926/80444586-a5d88c80-88d7-11ea-83c0-a890b4c274e3.png)
+
+
 ![Screen Shot 2020-04-27 at 6 00 34 PM](https://user-images.githubusercontent.com/22722926/80444587-a6712300-88d7-11ea-9ddf-e4ccdd1a8e3d.png)
 ![Screen Shot 2020-04-27 at 6 01 22 PM](https://user-images.githubusercontent.com/22722926/80444588-a6712300-88d7-11ea-801e-91b1f49ba066.png)
 ![Screen Shot 2020-04-27 at 6 01 37 PM](https://user-images.githubusercontent.com/22722926/80444589-a6712300-88d7-11ea-97f4-7f0da629030e.png)
