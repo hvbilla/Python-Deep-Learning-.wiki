@@ -284,6 +284,18 @@ The results of some samples are printed out
 ### Application:
 We have started on doing the application for our end product. It will be developed more in future increment.
 
+### Code:
+
+![Code](https://github.com/hvbilla/Python-Deep-Learning-/blob/master/project/Project%20increment2/Screenshots/Code.png)
+
+### Login:
+
+![Login](https://github.com/hvbilla/Python-Deep-Learning-/blob/master/project/Project%20increment2/Screenshots/Login.png)
+
+### Registration:
+
+![Registration](https://github.com/hvbilla/Python-Deep-Learning-/blob/master/project/Project%20increment2/Screenshots/Register.png)
+
 ## Team Contribution:
 * Sai Harshavardhan Maddula	: 25%
 * Venkata Sri Rohita Goparaju	: 25%
