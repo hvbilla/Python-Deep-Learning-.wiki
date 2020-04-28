@@ -177,6 +177,21 @@ As a part of cleaning the data. We need to separate the subject from background.
 
 
 
+![Screen Shot 2020-04-27 at 6 03 21 PM](https://user-images.githubusercontent.com/22722926/80444596-a7a25000-88d7-11ea-9f11-826369cf3a16.png)
+![Screen Shot 2020-04-27 at 5 58 17 PM](https://user-images.githubusercontent.com/22722926/80444576-a40ec900-88d7-11ea-8f85-292179a50de1.png)
+![Screen Shot 2020-04-27 at 5 58 26 PM](https://user-images.githubusercontent.com/22722926/80444581-a4a75f80-88d7-11ea-8bac-e9241933b011.png)
+![Screen Shot 2020-04-27 at 5 58 43 PM](https://user-images.githubusercontent.com/22722926/80444582-a53ff600-88d7-11ea-9c6f-e851aaf56e68.png)
+![Screen Shot 2020-04-27 at 5 58 56 PM](https://user-images.githubusercontent.com/22722926/80444585-a5d88c80-88d7-11ea-9325-957f96c329ca.png)
+![Screen Shot 2020-04-27 at 6 00 18 PM](https://user-images.githubusercontent.com/22722926/80444586-a5d88c80-88d7-11ea-83c0-a890b4c274e3.png)
+![Screen Shot 2020-04-27 at 6 00 34 PM](https://user-images.githubusercontent.com/22722926/80444587-a6712300-88d7-11ea-9ddf-e4ccdd1a8e3d.png)
+![Screen Shot 2020-04-27 at 6 01 22 PM](https://user-images.githubusercontent.com/22722926/80444588-a6712300-88d7-11ea-801e-91b1f49ba066.png)
+![Screen Shot 2020-04-27 at 6 01 37 PM](https://user-images.githubusercontent.com/22722926/80444589-a6712300-88d7-11ea-97f4-7f0da629030e.png)
+![Screen Shot 2020-04-27 at 6 01 46 PM](https://user-images.githubusercontent.com/22722926/80444590-a709b980-88d7-11ea-9437-289a0a2b8f2a.png)
+![Screen Shot 2020-04-27 at 6 02 00 PM](https://user-images.githubusercontent.com/22722926/80444591-a709b980-88d7-11ea-9991-017c7cccfc14.png)
+![Screen Shot 2020-04-27 at 6 02 10 PM](https://user-images.githubusercontent.com/22722926/80444592-a709b980-88d7-11ea-84e7-7bcba328b97f.png)
+![Screen Shot 2020-04-27 at 6 02 17 PM](https://user-images.githubusercontent.com/22722926/80444593-a7a25000-88d7-11ea-936d-3ad35850be6f.png)
+![Screen Shot 2020-04-27 at 6 02 25 PM](https://user-images.githubusercontent.com/22722926/80444594-a7a25000-88d7-11ea-874b-b74171cb8ba0.png)
+![Screen Shot 2020-04-27 at 6 02 30 PM](https://user-images.githubusercontent.com/22722926/80444595-a7a25000-88d7-11ea-93d4-faeec61405dd.png)
 
 
 
