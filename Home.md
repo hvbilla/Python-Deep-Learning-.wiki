@@ -96,11 +96,11 @@ Implementing__Image__classification__CNN__model.
 ### DataSets_Used:
  https://www.kaggle.com/slothkong/10-monkey-species&https://www.kaggle.com/prasunroy/natural-images
  
-
-
+![](https://github.com/hvbilla/Python-Deep-Learning-/blob/master/Labs/screenshots/3-1.png)
+![](https://github.com/hvbilla/Python-Deep-Learning-/blob/master/Labs/screenshots/3-2.png)
 ###  3_Evaluation_&_Discussion_:-
- 
-
+![](https://github.com/hvbilla/Python-Deep-Learning-/blob/master/Labs/screenshots/3-3.png)
+![](https://github.com/hvbilla/Python-Deep-Learning-/blob/master/Labs/screenshots/3-4.png)
  
 ### Discussion_3:-
 ## Task__ 4:-
