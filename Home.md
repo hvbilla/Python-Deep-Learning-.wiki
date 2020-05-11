@@ -4,8 +4,8 @@
 1.	Sai Harshavardhan Maddula (Class_Id: 15) 
 2.	Venkata Sri Rohita Goparaju(Class_Id: 27)
 3.	Divya Reddy Bandari (Class_Id: 7)
-### Vide-Link_:-  
-### Git_Hub_:- Link
+### Vide-Link_:-  https://www.youtube.com/watch?v=CpaqcJwbDDc&feature=youtu.be
+### Git_Hub_:- https://github.com/hvbilla/Python-Deep-Learning-/tree/master/Labs
 ## Introduction_:-
 This report is related to CSEEE5590\490Lab2assignment. In this report you can explore to the concepts of Python and Deep_learning concepts.
 ## Objectives_:-
