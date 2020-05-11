@@ -47,7 +47,7 @@ Building Sequential_Model using keras to Implement__Linear_Regression, plotting 
  
  
 
-### Discussion__1:-
+
 ## Task__ 2:-
 ### Parameters:-
 DataSets_Used:-https://www.kaggle.com/ronitf/heart-disease-uci
@@ -88,7 +88,7 @@ Implementing__Logistic__Regression
 ![](https://github.com/hvbilla/Python-Deep-Learning-/blob/master/Labs/screenshots/2-9.png)
 ### Results for optimizer 
 ![](https://github.com/hvbilla/Python-Deep-Learning-/blob/master/Labs/screenshots/2-10.png)
-### Discussion__2:-
+
 ## Task___3:-
 Parameters:-
 ### Workflow::
@@ -102,7 +102,7 @@ Implementing__Image__classification__CNN__model.
 ![](https://github.com/hvbilla/Python-Deep-Learning-/blob/master/Labs/screenshots/3-3.png)
 ![](https://github.com/hvbilla/Python-Deep-Learning-/blob/master/Labs/screenshots/3-4.png)
  
-### Discussion_3:-
+
 ## Task__ 4:-
 ### Parameters:-
 ### DataSets_Used:https://www.kaggle.com/c/sentiment-analysis-on-movie-reviews/data
@@ -110,16 +110,17 @@ Implementing__Image__classification__CNN__model.
 ### Workflow::
 Implementing__text__classification__CNN__model.
 
+![](https://github.com/hvbilla/Python-Deep-Learning-/blob/master/Labs/screenshots/4-1.png)
 
 
- 
 
+![](https://github.com/hvbilla/Python-Deep-Learning-/blob/master/Labs/screenshots/4-2.png)
  
 
 
 ### 4_Evaluation_&_Discussion_:-
- 
-### Discussion_4:-
+ ![](https://github.com/hvbilla/Python-Deep-Learning-/blob/master/Labs/screenshots/4-3.png)
+
 ## Task__ 5:-
 ### Parameters:-
 ### DataSets_Used:
@@ -129,34 +130,35 @@ https://www.kaggle.com/c/sentiment-analysis-on-movie-reviews/data
 ### Workflow::
 Implement__Text__Classification__LSTM__Model.
  
+![](https://github.com/hvbilla/Python-Deep-Learning-/blob/master/Labs/screenshots/5-1.png)
+
+![](https://github.com/hvbilla/Python-Deep-Learning-/blob/master/Labs/screenshots/5-2.png)
 
 ### 5_Evaluation_&_Discussion_:-
- 
-### Discussion_5:-
+
+![](https://github.com/hvbilla/Python-Deep-Learning-/blob/master/Labs/screenshots/5-3.png)
+
+
 ## Task__ 6:-
-### Parameters:-
-### DataSets_Used:
 
 ### Workflow::
 Comparing__Results__Of__CNN__Models & LSTM_models, for the text classification & finding best model.also tunening hyperparameters to attain good_accuracy & show the results.Applying autoencoders & showing encoding and decoding of image. 
 
 
-### 6_Evaluation_&_Discussion_:-
-### Discussion_6:-
 ## Task__ 7:-
 ### Parameters:-
 ### DataSets_Used:- 
 MNIST datase
 ### Workflow::
 Applying__Autoencoders__&_showing Encoding_&_Decoding_Of image.
-
+![](https://github.com/hvbilla/Python-Deep-Learning-/blob/master/Labs/screenshots/7-1.png)
+![](https://github.com/hvbilla/Python-Deep-Learning-/blob/master/Labs/screenshots/7-2.png)
  
  
 
 
 ### 7_Evaluation_&_Discussion__:-
- 
+![](https://github.com/hvbilla/Python-Deep-Learning-/blob/master/Labs/screenshots/7-3.png)
 
-### Discussion__7:-
-## Overall_Conclusion:-
+
 
