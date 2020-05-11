@@ -61,31 +61,33 @@ Implementing__Logistic__Regression
 
 ### Change in activation function:
  
-
+![](https://github.com/hvbilla/Python-Deep-Learning-/blob/master/Labs/screenshots/2-2.png)
 
 
 
 ### Change in text size:
- 
+ ![](https://github.com/hvbilla/Python-Deep-Learning-/blob/master/Labs/screenshots/2-3.png)
 
 
 ### Change in optimizer:
  
-
+![](https://github.com/hvbilla/Python-Deep-Learning-/blob/master/Labs/screenshots/2-4.png)
 
 ##  2_Evaluation_&_Discussion_:-
 
 ### Results with normalization and relu activation
  
- 
+ ![](https://github.com/hvbilla/Python-Deep-Learning-/blob/master/Labs/screenshots/2-5.png)
+![](https://github.com/hvbilla/Python-Deep-Learning-/blob/master/Labs/screenshots/2-6.png)
 ###  Results for activation tanh:
- 
- 
+![](https://github.com/hvbilla/Python-Deep-Learning-/blob/master/Labs/screenshots/2-7.png)
+![](https://github.com/hvbilla/Python-Deep-Learning-/blob/master/Labs/screenshots/2-8.png)
+
 ###  Results for change text size:
  
-
+![](https://github.com/hvbilla/Python-Deep-Learning-/blob/master/Labs/screenshots/2-9.png)
 ### Results for optimizer 
- 
+![](https://github.com/hvbilla/Python-Deep-Learning-/blob/master/Labs/screenshots/2-10.png)
 ### Discussion__2:-
 ## Task___3:-
 Parameters:-
