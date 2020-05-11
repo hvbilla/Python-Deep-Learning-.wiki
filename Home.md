@@ -53,8 +53,9 @@ Building Sequential_Model using keras to Implement__Linear_Regression, plotting 
 DataSets_Used:-https://www.kaggle.com/ronitf/heart-disease-uci
 
 ### Workflow::
-Implementing__Logistic__Regression
 
+Implementing__Logistic__Regression
+![](https://github.com/hvbilla/Python-Deep-Learning-/blob/master/Labs/screenshots/2-1.png)
  
 
 
