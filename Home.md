@@ -30,15 +30,20 @@ Bosten.cvs
 
 ### Workflow::
 Building Sequential_Model using keras to Implement__Linear_Regression, plotting TensorBoard,loss and how it changes while changing other parameters.
+![](https://github.com/hvbilla/Python-Deep-Learning-/blob/master/Labs/screenshots/1-1.png)
 
+![](https://github.com/hvbilla/Python-Deep-Learning-/blob/master/Labs/screenshots/1-2.png)
+ 
+![](https://github.com/hvbilla/Python-Deep-Learning-/blob/master/Labs/screenshots/1-3.png)
 
  
-
-  
 
 ### 1_Evaluation_&_Discussion_:-
 
- 
+ ![](https://github.com/hvbilla/Python-Deep-Learning-/blob/master/Labs/screenshots/1-4.png)
+
+![](https://github.com/hvbilla/Python-Deep-Learning-/blob/master/Labs/screenshots/1-5.png)
+![](https://github.com/hvbilla/Python-Deep-Learning-/blob/master/Labs/screenshots/1-6.png)
  
  
 
