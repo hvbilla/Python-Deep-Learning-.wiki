@@ -4,6 +4,8 @@
 1.	Sai Harshavardhan Maddula (Class_Id: 15) 
 2.	Venkata Sri Rohita Goparaju(Class_Id: 27)
 3.	Divya Reddy Bandari (Class_Id: 7)
+### Vide-Link_:-  
+### Git_Hub_:- Link
 ## Introduction_:-
 This report is related to CSEEE5590\490Lab2assignment. In this report you can explore to the concepts of Python and Deep_learning concepts.
 ## Objectives_:-
@@ -20,8 +22,7 @@ TensorFlow_graphs & sesions, Neural_Network, Activation_Function,
 Loss_Function, Optimizers, Word_Embedding, TypesOf Word 
 Embedding, Word2wec, Convolutional_Neural_Network (CNN), hyperparameters for CNN & Image Classification, Recurrent_Neural Network (RNN), LSTM, Implementing Text_Generator, Autoenocder, Dimension reduction on the Image data.
 
-### Vide-Link_:-  
-### Git_Hub_:- Link
+
 ## Task___1:-
 ### Parameters_:-
 ### DataSets_Used:
