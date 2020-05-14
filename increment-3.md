@@ -288,13 +288,13 @@ We have started on doing the application for our end product. It will be develop
 
 ![Code](https://github.com/hvbilla/Python-Deep-Learning-/blob/master/project/Project%20increment2/Screenshots/Code.png)
 
-### Login:
+### Homepage:
 
-![Login](https://github.com/hvbilla/Python-Deep-Learning-/blob/master/project/Project%20increment2/Screenshots/Login.png)
+https://github.com/hvbilla/Python-Deep-Learning-/blob/master/project/project%20increment%203/screenshots/UI.png
 
-### Registration:
+### Results:
 
-![Registration](https://github.com/hvbilla/Python-Deep-Learning-/blob/master/project/Project%20increment2/Screenshots/Register.png)
+https://github.com/hvbilla/Python-Deep-Learning-/blob/master/project/project%20increment%203/screenshots/prediction_result.png
 
 ## Team Contribution:
 * Sai Harshavardhan Maddula	: 25%
