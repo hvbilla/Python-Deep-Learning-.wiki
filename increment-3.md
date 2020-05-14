@@ -290,11 +290,12 @@ We have started on doing the application for our end product. It will be develop
 
 ### Homepage:
 
-https://github.com/hvbilla/Python-Deep-Learning-/blob/master/project/project%20increment%203/screenshots/UI.png
+
+![](https://github.com/hvbilla/Python-Deep-Learning-/blob/master/project/project%20increment%203/screenshots/UI.png)
 
 ### Results:
 
-https://github.com/hvbilla/Python-Deep-Learning-/blob/master/project/project%20increment%203/screenshots/prediction_result.png
+![](https://github.com/hvbilla/Python-Deep-Learning-/blob/master/project/project%20increment%203/screenshots/prediction_result.png)
 
 ## Team Contribution:
 * Sai Harshavardhan Maddula	: 25%
